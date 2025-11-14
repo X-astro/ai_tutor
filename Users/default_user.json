@@ -1,13 +1,13 @@
 {
   "user_id": "default_user",
   "created_at": 1762969843.0092998,
-  "last_updated": 1763052606.629387,
+  "last_updated": 1763123023.243122,
   "skill_states": {
     "counting_1_10": {
-      "memory_strength": -0.22787616611764222,
-      "last_practice_time": 1763052606.6189628,
-      "practice_count": 9,
-      "correct_count": 3
+      "memory_strength": 0.15341461174311777,
+      "last_practice_time": 1763123023.2347438,
+      "practice_count": 14,
+      "correct_count": 5
     },
     "number_recognition": {
       "memory_strength": 0.0,
@@ -273,6 +273,56 @@
       "is_correct": false,
       "response_time_seconds": 16.538,
       "timestamp": 1763052606.629387,
+      "time_penalty_applied": false
+    },
+    {
+      "question_id": "k_count_1",
+      "skill_ids": [
+        "counting_1_10"
+      ],
+      "is_correct": false,
+      "response_time_seconds": 17.421,
+      "timestamp": 1763122528.28496,
+      "time_penalty_applied": false
+    },
+    {
+      "question_id": "k_count_1",
+      "skill_ids": [
+        "counting_1_10"
+      ],
+      "is_correct": false,
+      "response_time_seconds": 24.628,
+      "timestamp": 1763122535.174208,
+      "time_penalty_applied": false
+    },
+    {
+      "question_id": "k_count_2",
+      "skill_ids": [
+        "counting_1_10"
+      ],
+      "is_correct": true,
+      "response_time_seconds": 23.425,
+      "timestamp": 1763122981.3992453,
+      "time_penalty_applied": false
+    },
+    {
+      "question_id": "k_count_2_gen_001",
+      "skill_ids": [
+        "counting_1_10"
+      ],
+      "is_correct": true,
+      "response_time_seconds": 16.159,
+      "timestamp": 1763123004.8059351,
+      "time_penalty_applied": false
+    },
+    {
+      "question_id": "k_count_2_gen_001_gen_001",
+      "skill_ids": [
+        "counting_1_10"
+      ],
+      "is_correct": false,
+      "response_time_seconds": 12.645,
+      "timestamp": 1763123023.243122,
       "time_penalty_applied": false
     }
   ],
